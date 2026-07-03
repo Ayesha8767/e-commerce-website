@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopWave — Back to School, Every Price</title>
+  <meta name="description" content="ShopWave dummy e-commerce practice site" />
+
+  <!-- Google Fonts: Poppins for display headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External stylesheet as required -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ SITE HEADER ============ -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="#" class="logo" aria-label="ShopWave home">
+        <span class="logo-mark">SW</span>
+        <span class="logo-text">shop<strong>wave</strong></span>
+      </a>
+
+      <form class="search-bar" role="search" aria-label="Site search">
+        <select class="search-category" aria-label="Search category">
+          <option>All</option>
+          <option>Electronics</option>
+          <option>Fashion</option>
+          <option>Home</option>
+        </select>
+        <input type="text" placeholder="Search ShopWave" aria-label="Search products" />
+        <button type="submit" aria-label="Submit search">🔍</button>
+      </form>
+
+      <nav class="header-actions" aria-label="Account and cart">
+        <a href="#" class="header-link">
+          <span class="link-label">Hello, sign in</span>
+          <span class="link-sub">Account &amp; Lists</span>
+        </a>
+        <a href="#" class="header-link">
+          <span class="link-label">Returns</span>
+          <span class="link-sub">&amp; Orders</span>
+        </a>
+        <a href="#" class="header-link cart">
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          <span class="cart-count">3</span>
+          <span class="link-sub">Cart</span>
+        </a>
+      </nav>
+    </div>
+
+    <nav class="header-bottom" aria-label="Category navigation">
+      <a href="#" class="all-menu">☰ All</a>
+      <a href="#">Today's Deals</a>
+      <a href="#">Electronics</a>
+      <a href="#">Fashion</a>
+      <a href="#">Home &amp; Kitchen</a>
+      <a href="#">Sports</a>
+      <a href="#">Gift Ideas</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO BANNER ============ -->
+    <section class="hero" aria-label="Back to school promotion">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Shop Back to School</p>
+        <h1 class="hero-title">School essentials<br />at every price</h1>
+        <a href="#categories" class="hero-cta">Shop the edit</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="float-icon i1">🎒</span>
+        <span class="float-icon i2">✂️</span>
+        <span class="float-icon i3">📓</span>
+        <span class="float-icon i4">✏️</span>
+        <span class="float-icon i5">🎧</span>
+      </div>
+    </section>
+
+    <!-- ============ PRIMARY CATEGORY GRID ============ -->
+    <section class="grid-section" id="categories" aria-label="Featured categories">
+      <div class="card-grid">
+
+        <article class="promo-card">
+          <h2>Most-loved for young students</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-a"><span>🧮</span></div>
+            <div class="tile tile-b"><span>🖍️</span></div>
+            <div class="tile tile-c"><span>📐</span></div>
+            <div class="tile tile-d"><span>🖊️</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Best gear for gaming</h2>
+          <div class="promo-tiles single">
+            <div class="tile tile-gaming"><span>🎮</span></div>
+          </div>
+          <a href="#" class="promo-link">Shop gaming</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Shop fashion for less</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-e"><span>👕</span></div>
+            <div class="tile tile-f"><span>👖</span></div>
+            <div class="tile tile-g"><span>👗</span></div>
+            <div class="tile tile-h"><span>👟</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Most-loved school supplies</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-i"><span>📎</span></div>
+            <div class="tile tile-j"><span>📔</span></div>
+            <div class="tile tile-k"><span>🎨</span></div>
+            <div class="tile tile-l"><span>🧷</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ SECONDARY CATEGORY GRID ============ -->
+    <section class="grid-section" aria-label="Home and lifestyle categories">
+      <div class="card-grid">
+
+        <article class="promo-card">
+          <h2>New home arrivals under $50</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-home1"><span>🕯️</span></div>
+            <div class="tile tile-home2"><span>🪴</span></div>
+            <div class="tile tile-home3"><span>🖼️</span></div>
+            <div class="tile tile-home4"><span>🧺</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Top picks in Kitchen</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-kit1"><span>🍳</span></div>
+            <div class="tile tile-kit2"><span>🫖</span></div>
+            <div class="tile tile-kit3"><span>🔪</span></div>
+            <div class="tile tile-kit4"><span>🥣</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Refresh your look</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-look1"><span>👜</span></div>
+            <div class="tile tile-look2"><span>🕶️</span></div>
+            <div class="tile tile-look3"><span>👒</span></div>
+            <div class="tile tile-look4"><span>💍</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Prep appliances for updated spaces</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-app1"><span>🌀</span></div>
+            <div class="tile tile-app2"><span>🧊</span></div>
+            <div class="tile tile-app3"><span>🔥</span></div>
+            <div class="tile tile-app4"><span>💨</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ HORIZONTAL PRODUCT CAROUSEL ============ -->
+    <section class="carousel-section" aria-label="Popular products in PC essentials">
+      <h2 class="section-title">Popular products in PC essentials</h2>
+      <div class="carousel">
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-1"><span>🖱️</span></div>
+          <p class="product-name">Wireless Mouse</p>
+          <p class="product-price">$18.99</p>
+        </div>
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-2"><span>⌨️</span></div>
+          <p class="product-name">Mechanical Keyboard</p>
+          <p class="product-price">$54.50</p>
+        </div>
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-3"><span>🔌</span></div>
+          <p class="product-name">USB-C Hub</p>
+          <p class="product-price">$27.00</p>
+        </div>
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-4"><span>💻</span></div>
+          <p class="product-name">Laptop Stand</p>
+          <p class="product-price">$32.75</p>
+        </div>
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-5"><span>🎧</span></div>
+          <p class="product-name">Noise-Cancelling Headset</p>
+          <p class="product-price">$89.99</p>
+        </div>
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-6"><span>📷</span></div>
+          <p class="product-name">HD Webcam</p>
+          <p class="product-price">$41.20</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TOP PICKS ROW ============ -->
+    <section class="carousel-section" aria-label="Top picks for you">
+      <h2 class="section-title">Top picks for you</h2>
+      <div class="carousel">
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-7"><span>🧴</span></div>
+          <p class="product-name">Hand Cream Set</p>
+          <p class="product-price">$12.40</p>
+        </div>
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-8"><span>🧦</span></div>
+          <p class="product-name">Ankle Socks 6-Pack</p>
+          <p class="product-price">$9.99</p>
+        </div>
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-9"><span>🧢</span></div>
+          <p class="product-name">Classic Cap</p>
+          <p class="product-price">$14.00</p>
+        </div>
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-10"><span>🥤</span></div>
+          <p class="product-name">Insulated Tumbler</p>
+          <p class="product-price">$21.30</p>
+        </div>
+        <div class="product-card" tabindex="0">
+          <div class="product-thumb thumb-11"><span>📱</span></div>
+          <p class="product-name">Phone Grip Stand</p>
+          <p class="product-price">$7.50</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LIFESTYLE GRID ============ -->
+    <section class="grid-section" aria-label="Lifestyle categories">
+      <div class="card-grid">
+
+        <article class="promo-card">
+          <h2>Have more fun with family</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-fam1"><span>🎲</span></div>
+            <div class="tile tile-fam2"><span>🧩</span></div>
+            <div class="tile tile-fam3"><span>🪁</span></div>
+            <div class="tile tile-fam4"><span>⚽</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Weekend home essentials</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-week1"><span>👜</span></div>
+            <div class="tile tile-week2"><span>🧴</span></div>
+            <div class="tile tile-week3"><span>🕶️</span></div>
+            <div class="tile tile-week4"><span>👛</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Neat-look watches</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-watch1"><span>⌚</span></div>
+            <div class="tile tile-watch2"><span>⌚</span></div>
+            <div class="tile tile-watch3"><span>⌚</span></div>
+            <div class="tile tile-watch4"><span>⌚</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Gaming merchandise</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-merch1"><span>👕</span></div>
+            <div class="tile tile-merch2"><span>🧢</span></div>
+            <div class="tile tile-merch3"><span>☕</span></div>
+            <div class="tile tile-merch4"><span>🎽</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ BEST SELLERS STRIP: CLOTHING ============ -->
+    <section class="carousel-section" aria-label="Best sellers in Clothing, Shoes and Jewelry">
+      <h2 class="section-title">Best Sellers in Clothing, Shoes &amp; Jewelry</h2>
+      <div class="carousel round-carousel">
+        <div class="round-card" tabindex="0"><span>🧦</span></div>
+        <div class="round-card" tabindex="0"><span>🩴</span></div>
+        <div class="round-card" tabindex="0"><span>👟</span></div>
+        <div class="round-card" tabindex="0"><span>🧤</span></div>
+        <div class="round-card" tabindex="0"><span>👙</span></div>
+        <div class="round-card" tabindex="0"><span>👔</span></div>
+      </div>
+    </section>
+
+    <!-- ============ BEST SELLERS STRIP: HOME ============ -->
+    <section class="carousel-section" aria-label="Best sellers in Home and Kitchen">
+      <h2 class="section-title">Best Sellers in Home &amp; Kitchen</h2>
+      <div class="carousel round-carousel">
+        <div class="round-card" tabindex="0"><span>🛏️</span></div>
+        <div class="round-card" tabindex="0"><span>🖼️</span></div>
+        <div class="round-card" tabindex="0"><span>🕯️</span></div>
+        <div class="round-card" tabindex="0"><span>🧴</span></div>
+        <div class="round-card" tabindex="0"><span>🪝</span></div>
+        <div class="round-card" tabindex="0"><span>🥤</span></div>
+      </div>
+    </section>
+
+    <!-- ============ LEVEL UP GRID ============ -->
+    <section class="grid-section" aria-label="Level up categories">
+      <div class="card-grid">
+
+        <article class="promo-card">
+          <h2>Gear up for gift</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-gift1"><span>🎁</span></div>
+            <div class="tile tile-gift2"><span>🎀</span></div>
+            <div class="tile tile-gift3"><span>💐</span></div>
+            <div class="tile tile-gift4"><span>🧸</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Level up your beauty routine</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-beauty1"><span>💄</span></div>
+            <div class="tile tile-beauty2"><span>🧴</span></div>
+            <div class="tile tile-beauty3"><span>🪞</span></div>
+            <div class="tile tile-beauty4"><span>💅</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Level up your PC fare</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-pc1"><span>🖥️</span></div>
+            <div class="tile tile-pc2"><span>🕹️</span></div>
+            <div class="tile tile-pc3"><span>🖱️</span></div>
+            <div class="tile tile-pc4"><span>🎙️</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Level up your gardening</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-garden1"><span>🌱</span></div>
+            <div class="tile tile-garden2"><span>🪴</span></div>
+            <div class="tile tile-garden3"><span>🧤</span></div>
+            <div class="tile tile-garden4"><span>🪣</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ BEST SELLERS STRIP: SPORTS ============ -->
+    <section class="carousel-section" aria-label="Best sellers in Sports and Outdoors">
+      <h2 class="section-title">Best Sellers in Sports &amp; Outdoors</h2>
+      <div class="carousel round-carousel">
+        <div class="round-card" tabindex="0"><span>🏋️</span></div>
+        <div class="round-card" tabindex="0"><span>🧘</span></div>
+        <div class="round-card" tabindex="0"><span>🚴</span></div>
+        <div class="round-card" tabindex="0"><span>🏊</span></div>
+        <div class="round-card" tabindex="0"><span>⛺</span></div>
+        <div class="round-card" tabindex="0"><span>🥾</span></div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL GRID ============ -->
+    <section class="grid-section" aria-label="Curate your categories">
+      <div class="card-grid">
+
+        <article class="promo-card">
+          <h2>Curate your categories</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-cur1"><span>👕</span></div>
+            <div class="tile tile-cur2"><span>📱</span></div>
+            <div class="tile tile-cur3"><span>🎧</span></div>
+            <div class="tile tile-cur4"><span>🧴</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Score the top PCs &amp; more</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-score1"><span>💻</span></div>
+            <div class="tile tile-score2"><span>🖨️</span></div>
+            <div class="tile tile-score3"><span>🖥️</span></div>
+            <div class="tile tile-score4"><span>⌨️</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Made to move</h2>
+          <div class="promo-tiles">
+            <div class="tile tile-move1"><span>🥁</span></div>
+            <div class="tile tile-move2"><span>🎸</span></div>
+            <div class="tile tile-move3"><span>🎹</span></div>
+            <div class="tile tile-move4"><span>🎻</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+        <article class="promo-card">
+          <h2>Upgrade your home furniture</h2>
+          <div class="promo-tiles single">
+            <div class="tile tile-furniture"><span>🛋️</span></div>
+          </div>
+          <a href="#" class="promo-link">See more</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ CTA BANNER ============ -->
+    <section class="cta-banner" aria-label="Sign in for recommendations">
+      <p>See personalized recommendations</p>
+      <a href="#" class="cta-btn">Sign in</a>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <a href="#" class="back-to-top">Back to top</a>
+
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h3>Get to Know Us</h3>
+        <a href="#">About ShopWave</a>
+        <a href="#">Careers</a>
+        <a href="#">Press Releases</a>
+        <a href="#">ShopWave Cares</a>
+      </div>
+      <div class="footer-col">
+        <h3>Make Money with Us</h3>
+        <a href="#">Sell on ShopWave</a>
+        <a href="#">Become an Affiliate</a>
+        <a href="#">Advertise Your Products</a>
+        <a href="#">Self-Publish</a>
+      </div>
+      <div class="footer-col">
+        <h3>Payment Products</h3>
+        <a href="#">ShopWave Card</a>
+        <a href="#">Shop with Points</a>
+        <a href="#">Reload Balance</a>
+        <a href="#">Currency Converter</a>
+      </div>
+      <div class="footer-col">
+        <h3>Let Us Help You</h3>
+        <a href="#">Your Account</a>
+        <a href="#">Returns Centre</a>
+        <a href="#">100% Purchase Protection</a>
+        <a href="#">Help</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span class="footer-logo">shop<strong>wave</strong></span>
+      <p>Dummy practice project — not affiliated with any retailer. Built with HTML &amp; CSS only.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
